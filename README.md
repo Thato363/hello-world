@@ -2,7 +2,7 @@
 
 My name is Thato and i'm learning to code at UnicollegeSA.
 
-## ABOUT mE
+## ABOUT Me
 - location: Krugersdorp, South africa
 - Currntly learning; Computational Thinking
 - Gaol: become a software developer
